@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Invoice - Reel & Rhythm</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/merch/logo.jpeg" alt="Reel & Rhythm Logo" class="logo">
+    <h1>🎬 Reel & Rhythm 🎵</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html">Movie Rentals</a></li>
+        <li><a href="music.html">Music Rentals</a></li>
+        <li><a href="products.html">Merchandise</a></li>
+        <li><a href="reviews.html">Review Hub</a></li>
+        <li><a href="invoice.html"> 🛒 Invoice (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="invoice">
+      <h2>Your Invoice</h2>
+      <p>Review your selected items before requesting your invoice.</p>
+      <div id="invoice-items">
+        <p>Loading your items...</p>
+      </div>
+      <form id="invoiceForm">
+        <input type="email" id="customerEmail" placeholder="Enter your email to request invoice" required>
+        <button type="submit">Request Invoice</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Reel & Rhythm. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

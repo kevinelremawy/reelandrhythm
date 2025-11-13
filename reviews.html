@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews - Reel & Rhythm</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/merch/logo.jpeg" alt="Reel & Rhythm Logo" class="logo">
+    <h1>🎬 Reel & Rhythm 🎵</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html">Movie Rentals</a></li>
+        <li><a href="music.html">Music Rentals</a></li>
+        <li><a href="products.html">Merchandise</a></li>
+        <li><a href="reviews.html">Review Hub</a></li>
+        <li><a href="invoice.html"> 🛒 Invoice (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="reviews">
+      <h2>Review Hub</h2>
+      <form id="reviewForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <textarea id="review" placeholder="Your Review" required></textarea>
+        <button type="submit">Submit Review</button>
+      </form>
+      <div id="reviewList">
+        <!-- Reviews will display here -->
+      </div>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+  <footer>
+    <p>&copy; 2025 Reel & Rhythm. All rights reserved.</p>
+  </footer>
+</body>
+</html>

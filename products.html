@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Merchandise - Reel & Rhythm</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="images/merch/logo.jpeg" alt="Reel & Rhythm Logo" class="logo">
+    <h1>🍪 Reel & Rhythm 👜</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html">Movie Rentals</a></li>
+        <li><a href="music.html">Music Rentals</a></li>
+        <li><a href="products.html">Merchandise</a></li>
+        <li><a href="reviews.html">Review Hub</a></li>
+        <li><a href="invoice.html">🛒 Invoice (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="products">
+      <h2>Merchandise</h2>
+      <div class="card-container">
+
+        <!-- Black T-Shirt -->
+        <div class="card">
+          <img src="images/merch/blacktshirt.png" alt="Black T-Shirt">
+          <h3 class="item-title">Black T-Shirt</h3>
+          <select class="size-select">
+            <option value="">Select Size</option>
+            <option value="S">Small</option>
+            <option value="M">Medium</option>
+            <option value="L">Large</option>
+            <option value="XL">X-Large</option>
+          </select>
+          <button class="add-invoice">Add to Invoice</button>
+        </div> 
+
+       <!-- Tan T-Shirt -->
+       <div class="card">
+        <img src="images/merch/tanshirt.png" alt="Tan T-Shirt">
+        <h3 class="item-title">Tan T-Shirt</h3>
+        <select class="size-select">
+          <option value="">Select Size</option>
+          <option value="S">Small</option>
+          <option value="M">Medium</option>
+          <option value="L">Large</option>
+          <option value="XL">X-Large</option>
+        </select>
+        <button class="add-invoice">Add to Invoice</button>
+      </div>
+
+        <!-- White T-Shirt (Front + Back) -->
+        <div class="card">
+          <div class="multi-image">
+            <img src="images/merch/whitetshirt.png" alt="White T-Shirt Front">
+          </div>
+          <h3 class="item-title">White T-Shirt</h3>
+          <select class="size-select">
+            <option value="">Select Size</option>
+            <option value="S">Small</option>
+            <option value="M">Medium</option>
+            <option value="L">Large</option>
+            <option value="XL">X-Large</option>
+          </select>
+          <button class="add-invoice">Add to Invoice</button>
+        </div>
+
+        <!-- Tan Hoodie -->
+        <div class="card">
+          <img src="images/merch/tanhoodie.png" alt="Tan Hoodie">
+          <h3 class="item-title">Tan Hoodie</h3>
+          <select class="size-select">
+            <option value="">Select Size</option>
+            <option value="S">Small</option>
+            <option value="M">Medium</option>
+            <option value="L">Large</option>
+            <option value="XL">X-Large</option>
+          </select>
+          <button class="add-invoice">Add to Invoice</button>
+        </div>
+
+        
+        <!-- Tote Bag -->
+        <div class="card">
+          <img src="images/merch/totebag.png" alt="Tote Bag">
+          <h3 class="item-title">Tote Bag</h3>
+          <button class="add-invoice">Add to Invoice</button>
+        </div>
+
+        <!-- Stickers -->
+        <div class="card">
+          <img src="images/merch/stickers.png" alt="Stickers">
+          <h3 class="item-title">Stickers</h3>
+          <button class="add-invoice">Add to Invoice</button>
+        </div>
+
+
+      </div>
+    </section>
+  </main>
+
+  <div id="confirmation-message" style="display: none;">Item added to invoice!</div>
+
+  <footer>
+    <p>&copy; 2025 Reel & Rhythm. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
